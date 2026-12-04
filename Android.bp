@@ -1701,6 +1701,39 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "android.hardware.audio@7.0-util-v34",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/android.hardware.audio@7.0-util-v34.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libutils",
+                "libhidlbase",
+                "android.hardware.audio.common-util",
+                "android.hardware.audio.common@7.0",
+                "android.hardware.audio.common@7.0-enums",
+                "android.hardware.audio.common@7.0-util",
+                "android.hardware.audio@7.0",
+                "libbase",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "android.hardware.audio@7.0-impl-mediatek",
     owner: "xiaomi",
     strip: {
@@ -1722,7 +1755,7 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libutils",
                 "android.hardware.audio@7.0",
-                "android.hardware.audio@7.0-util",
+                "android.hardware.audio@7.0-util-v34",
                 "android.hardware.audio.common@7.0",
                 "android.hardware.audio.common@7.0-enums",
                 "android.hardware.audio.common@7.0-util",
