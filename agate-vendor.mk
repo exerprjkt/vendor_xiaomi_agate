@@ -1274,6 +1274,3 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libneuron_runtime_so \
     vendor_lib64_libnir_neon_driver_so \
     vendor_lib64_libpq_prot_so
-
-PRODUCT_BOOT_JARS += \
-    camerax-vendor-extensions
