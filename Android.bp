@@ -21962,6 +21962,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libudf",
+    allow_undefined_symbols: true,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -25147,6 +25148,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libsink-mtk",
+    allow_undefined_symbols: true,
     owner: "xiaomi",
     strip: {
         none: true,
