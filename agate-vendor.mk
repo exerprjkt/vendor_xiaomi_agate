@@ -1102,7 +1102,6 @@ PRODUCT_PACKAGES += \
     libthhclient \
     libtlcWidevineModularDrm \
     libtrm \
-    libudf \
     liburee_meta_drmkeyinstall \
     libvia-ril \
     libviagpsrpc \

@@ -21961,34 +21961,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libudf",
-    allow_undefined_symbols: true,
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libudf.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libbase",
-                "libunwindstack",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "liburee_meta_drmkeyinstall",
     owner: "xiaomi",
     strip: {
@@ -26015,7 +25987,6 @@ cc_prebuilt_binary {
                 "proprietary/vendor/bin/hw/camerahalserver",
             ],
             shared_libs: [
-                "libudf",
                 "liblog",
                 "libutils",
                 "libcutils",
